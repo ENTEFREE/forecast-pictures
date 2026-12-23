@@ -3,76 +3,125 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Forecast Pictures — AI film, vertical drama and immersive worlds</title>
-<meta name="description" content="Forecast Pictures is a New Jersey production company making AI-generated drama, commercials and immersive worlds, and building the tools it needs to direct them.">
+<title>Forecast Pictures: films, series and worlds you can walk into</title>
+<meta name="description" content="Forecast Pictures makes films, vertical dramas and commercials, builds AI production software, and is developing VR worlds.">
 <link rel="canonical" href="https://forecast.pictures/">
 <meta property="og:title" content="Forecast Pictures">
-<meta property="og:description" content="AI film, vertical drama and immersive worlds. Jersey City, NJ.">
+<meta property="og:description" content="We’re building worlds you can walk into.">
 <meta property="og:url" content="https://forecast.pictures/">
-<style>
-:root{--ink:#14202b;--paper:#e9eef0;--line:#9fb0b8;--soft:#4b5d68;--front:#c8371f}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font:18px/1.6 "Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif}
-a{color:inherit;text-underline-offset:.2em}
-a:focus-visible{outline:3px solid var(--front);outline-offset:4px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
-header .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;padding-top:24px;padding-bottom:24px}
-.name{font-weight:700;text-decoration:none;white-space:nowrap}
-nav{display:flex;gap:24px;font-size:16px}
-nav a{text-decoration:none;padding:6px 0}
-nav a:hover{text-decoration:underline}
-.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
-.hero svg{position:absolute;inset:0;width:100%;height:100%}
-.hero .wrap{position:relative;padding-top:clamp(72px,13vw,168px);padding-bottom:clamp(72px,12vw,150px)}
-h1{font-size:clamp(42px,7.4vw,92px);line-height:1.02;letter-spacing:-.03em;font-weight:600;max-width:11em;text-wrap:balance}
-.hero p{max-width:34em;margin-top:28px;font-size:20px}
-section{padding:80px 0;border-bottom:1px solid var(--line)}
-h2{font-size:clamp(28px,3.6vw,42px);line-height:1.12;letter-spacing:-.02em;font-weight:600;margin-bottom:32px;text-wrap:balance}
-h3{font-size:21px;line-height:1.3;font-weight:600}
-.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px 48px;padding:24px 0;border-top:1px solid var(--line)}
-.row p{max-width:38em}
-.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
-.split p+p,.about p+p{margin-top:18px}
-.about{max-width:42em}
-.soft{color:var(--soft)}
-.mail{font-size:clamp(24px,4vw,46px);font-weight:600;letter-spacing:-.02em;overflow-wrap:anywhere}
-footer{padding:32px 0 48px;font-size:15px;color:var(--soft)}
-@media(max-width:720px){body{font-size:17px}.row,.split{grid-template-columns:minmax(0,1fr)}section{padding:56px 0}.wrap{padding:0 20px}header .wrap{flex-wrap:wrap;gap:6px 24px}nav{gap:20px;font-size:16px}.hero .wrap{padding-bottom:230px}.hero svg{top:auto;height:230px}.split{gap:28px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<meta property="og:image" content="https://forecast.pictures/hero-small.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="schibsted-400.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="wrap"><a class="name" href="#top">Forecast Pictures</a><nav aria-label="Main"><a href="#work">Work</a><a href="#tools">Tools</a><a href="#founder">Founder</a><a href="#contact">Contact</a></nav></div></header>
-<main id="top">
-<div class="hero">
-<svg viewBox="0 0 1200 620" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none">
-<g stroke="#b9c7cd" stroke-width="1.5"><path d="M560-20C760 90 1010 60 1230 190"/><path d="M500 640C560 420 760 300 1230 330"/><path d="M620 640C680 480 840 390 1230 410"/><path d="M740 640C790 540 920 480 1230 490"/><path d="M700-20C860 50 1050 20 1230 100"/></g>
-<path d="M640 640C700 430 900 260 1230 250" stroke="#c8371f" stroke-width="4"/>
-<g fill="#c8371f"><path d="M706 482a22 22 0 0 1 30-36z"/><path d="M806 372a22 22 0 0 1 36-26z"/><path d="M934 301a22 22 0 0 1 42-16z"/><path d="M1082 262a22 22 0 0 1 44-7z"/></g>
-</svg>
-<div class="wrap"><h1>We make drama for the next screen.</h1>
-<p>Forecast Pictures produces AI-generated series, films and commercials, and is developing stories you can step inside. We also build the tools we need to direct them.</p></div></div>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="name" href="#top">Forecast Pictures</a><nav aria-label="Main"><a href="#worlds">Worlds</a><a href="#system">System</a><a href="#review">Review</a><a href="#work">Work</a><a href="#founder">Founder</a><a class="mailto" href="#contact">Contact</a></nav></header>
+<main id="main">
+<section class="hero" id="top">
+<img src="hero.jpg" srcset="hero-small.jpg 1200w, hero.jpg 1875w" sizes="(max-width:700px) 220vw, 100vw" width="1875" height="839" alt="In a grand red cinema, a desert spills off the screen and over the front seats. A woman in a blue dress walks barefoot up the sand into the film." fetchpriority="high">
+<div class="wrap"><h1>We’re building worlds you can walk into.</h1>
+<p>Forecast Pictures makes vertical drama, films and commercials in live action and with AI. Our VR worlds are in development.</p>
+<p>We have had paid projects from the start. In December 2026 we ran our own AI review system on 26 episodes of a single vertical drama.</p></div>
+</section>
 
-<section id="work"><div class="wrap"><h2>What we make</h2>
-<div class="row"><h3>Vertical drama</h3><p>Serialized stories in one-to-three-minute episodes, written for English-speaking audiences and produced with generative video, from script through final delivery.</p></div>
-<div class="row"><h3>Film and commercials</h3><p>Short films and brand spots where AI handles the shots a budget would normally rule out, and a director still decides every one of them.</p></div>
-<div class="row"><h3>Immersive worlds and games</h3><p>In development: virtual spaces for headsets, where the audience stands inside the scene and the story has to be staged around them.</p></div>
+<section class="world dark" id="worlds"><div class="wrap two">
+<h2>A key turns in the lock behind her. Where do you look?</h2>
+<div class="prose"><p>In a film, the director answers for you, with a cut to the door or a close shot of her face. In a world, you are standing in the kitchen with her, and the scene has to work wherever you turn.</p>
+<p>That is the storytelling we want to invent. A turn of your head does the work of a cut. We are developing VR worlds, and games that grow out of them, around that idea.</p>
+<p>The farther you can go in a world, the more story it needs. So we are building a way to make a great deal of it well, starting with vertical drama, where a single story runs for dozens of episodes.</p></div>
 </div></section>
 
-<section id="tools"><div class="wrap split"><h2>Generated video still needs directing</h2><div>
-<p>A model can give you a beautiful shot. It won't reliably give you the same room, the same actor and the right eyeline twenty shots in a row. That is the problem we run into every day, so it is the one we are working on.</p>
-<p>We are developing a production workflow that starts with a 3D blocking stage: place the characters, set the camera, lock the geography of the scene, then send those frames to video models as references. The current prototype runs in a browser and builds on open-source software. It is meant for our own productions first.</p>
+<section id="system"><div class="wrap">
+<div class="two"><h2>Our goal: 100 series a day from a team of two or three</h2>
+<div class="prose"><p>Most AI drama today is still made by hand, one shot at a time. We are working toward a fully automated process that writes, produces, reviews and supervises in batches, with people only in the key positions.</p>
+<p>The hundredth series has to be as good as the first, so quality control came first. Here is where each part stands today.</p></div></div>
+<ol class="stages">
+<li><h3>Write</h3><p>A co-writer that outlines the season, drafts the episodes and rewrites scenes from notes.</p><span class="dev">In development</span></li>
+<li><h3>Produce</h3><p>We direct AI models shot by shot today. A 3D stage for planning the camera is the next step.</p><span class="dev">3D stage in prototype</span></li>
+<li><h3>Review</h3><p>Checks assets before animation, then compares each cut with the script.</p><span>In commercial use</span></li>
+<li><h3>Supervise</h3><p>A director sets the taste, approves the notes and makes the final call.</p><span>A director decides</span></li>
+</ol></div></section>
+
+<section id="review" class="dark"><div class="wrap">
+<div class="two"><h2>A review system that watches like a director</h2>
+<div class="prose"><p>It watches the full cut, listens to the sound and compares both with the script, starting from what each character wants and knows in that episode.</p><p>Each note is pinned to a timecode and covers one problem. It says what the viewer might misread and suggests the smallest fix.</p></div></div>
+<div class="demo" id="demo">
+<figure><div class="player"><video id="cut" src="fridge.mp4" poster="fridge.jpg" width="1280" height="720" muted playsinline preload="none" aria-label="In a painted 1950s kitchen, a woman holds a red panel, then crouches to fit a silver door into a red vending machine."></video>
+<div class="bar" aria-hidden="true"><i></i><u style="left:3%"></u><u style="left:62%"></u></div></div>
+<figcaption>A sped-up recreation of a director-approved review, on our own footage: a photoreal woman in a painted world.</figcaption></figure>
+<div class="agent">
+<div class="agent-top"><span>Review agent</span><button class="play" type="button">Pause</button></div>
+<ol class="posted">
+<li><b>0:21</b><span><strong>Must fix</strong>Lose the right-hand ring. Left hand only, like 0:16.</span></li>
+<li><b>0:24</b><span><strong>Must fix</strong>She was holding the whole red panel. Now it’s already on and she’s fitting just the silver door. Show the panel going in.</span></li>
+</ol>
+<div class="composer" aria-hidden="true"><b id="tc">0:21</b><p id="typed"></p><span id="state">Approved by the director</span></div>
+</div></div>
+<div class="pair">
+<div><h3>Before anything moves</h3><p>Characters, sets, props and effects pass four checks in order: delivery spec, match to the script, whether they will hold up across shots, and whether they look right. Is it the same face in every image? Each finding is graded a blocker, a must fix or a suggestion.</p></div>
+<div><h3>When the cut is in</h3><p>The system reviews performance, eyelines, camera, continuity, dialogue, subtitles and the last beat of each episode. One 100-second episode drew 31 notes. When a new version arrives, every earlier note is checked again and marked fixed, partly fixed or not fixed.</p></div>
+<div><h3>The director’s call</h3><p>A director approves the notes before they go out. We have compared 408 notes with what a director kept, rewrote or deleted, which is how we teach the system what matters to that director.</p></div>
 </div></div></section>
 
-<section id="founder"><div class="wrap split"><h2>Bohan Zhang, founder</h2><div class="about">
-<p>Bohan is a producer and director. Before starting Forecast Pictures, Bohan led New York production for DramaWave and was one of two regional producers covering the Eastern United States for ReelShort, working on live-action and AI vertical series.</p>
-<p>Bohan holds an MFA in Creative Producing from Columbia University and a BFA from Beijing Film Academy, and received a Sloan production grant for the science-fiction short <i>Do You Have a Name</i>.</p>
-<p><a href="https://bohanfilm.com/">See Bohan's earlier work at bohanfilm.com</a></p>
-</div></div></section>
+<section id="script"><div class="wrap">
+<div class="two"><h2>A writing partner that remembers the whole season</h2>
+<div class="prose"><p>Our AI co-writer is in development for series of 50 to 60 episodes. It works with the writer from idea to full scripts, and through every rewrite it tracks what has happened, who knows what, and which decisions are locked.</p>
+<p>Take the example below. Tell it “Episode 8. Her husband can’t know yet. Give that line to her rival,” and it comes back with a new scene. We have already used it to read through and revise a complete 45-episode series.</p></div></div>
+<figure class="table"><figcaption id="who">Who knows what, episode by episode (invented example)</figcaption><div class="scroll" tabindex="0" role="region" aria-labelledby="who"><table aria-labelledby="who">
+<thead><tr><th scope="col">The secret: Nora owns the hotel</th><th scope="col">Ep 1</th><th scope="col">Ep 8</th><th scope="col">Ep 14</th><th scope="col">Ep 22</th></tr></thead>
+<tbody><tr><th scope="row">The audience</th><td class="k">Knows</td><td class="k">Knows</td><td class="k">Knows</td><td class="k">Knows</td></tr>
+<tr><th scope="row">Her husband</th><td>No idea</td><td>No idea</td><td class="s">Suspects</td><td class="k">Knows</td></tr>
+<tr><th scope="row">Her rival</th><td>No idea</td><td class="k">Knows</td><td class="k">Knows</td><td class="k">Knows</td></tr></tbody></table></div></figure>
+</div></section>
 
-<section id="contact"><div class="wrap"><h2>Talk to us about a project</h2><a class="mail" href="mailto:bohan@forecast.pictures">bohan@forecast.pictures</a></div></section>
+<section id="work" class="dark"><div class="wrap">
+<div class="two"><h2>What you can hire us to make</h2>
+<div class="prose"><p>Vertical series, films and commercials, in live action and with AI. We come from sets, where you can move the camera a few inches to find the door over an actor’s shoulder. We want that same control over a generated shot.</p><p>So we are building a 3D stage that runs in a browser. We place the characters, set the camera, and hand those frames to the video model as references. It is a working prototype on open-source software.</p></div></div>
+</div></section>
+
+<section id="founder"><div class="wrap">
+<div class="two"><h2>Led by a producer and director</h2>
+<div class="prose"><p>Bohan Zhang founded Forecast Pictures in October 2026 after working on more than 20 vertical series, in live action and with AI.</p>
+<p>Bohan led DramaWave’s New York studio, on series with more than 10 million views and $1 million in revenue, and was one of two regional producers covering the Eastern United States for ReelShort. Bohan has also directed commercials for Sisley and TECNO.</p>
+<p>Bohan holds an MFA in Creative Producing from Columbia University and a BFA from Beijing Film Academy, and received a $21,000 Sloan production grant for the science-fiction short <i>Do You Have a Name</i>.</p>
+<p><a href="https://bohanfilm.com/">Bohan’s credits and films</a></p></div></div>
+</div></section>
+
+<section id="contact" class="dark"><div class="wrap"><h2>Talk to us about a project</h2><p>Commissioning a production? Send a short brief and tell us how far along you are. Building a video model or working in VR? Tell us about a scene you would like to try together.</p><a class="mail" href="mailto:bohan@forecast.pictures">bohan@forecast.pictures</a></div></section>
 </main>
-<footer><div class="wrap">© 2026 Forecast Pictures LLC, Jersey City, New Jersey</div></footer>
-</body>
-</html>
+<footer class="dark"><div class="wrap"><span>© 2026 Forecast Pictures LLC</span><span>Jersey City, New Jersey</span></div></footer>
+<script>
+const $=s=>document.querySelector(s),demo=$('#demo'),cut=$('#cut'),items=[...document.querySelectorAll('.posted li')],
+typed=$('#typed'),tc=$('#tc'),state=$('#state'),fill=$('.bar i'),btn=$('.play');
+const START=21.4,STOPS=[.12,2.6],still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let paused=still,visible=false,started=false;
+const frame=()=>new Promise(requestAnimationFrame);
+// Waits in running time only, so pausing or scrolling away freezes the demo.
+const wait=async ms=>{let last=performance.now();while(ms>0){await frame();const n=performance.now();if(!paused&&visible)ms-=n-last;last=n}};
+const type=async text=>{let ms=0,last=performance.now();while(ms<text.length*26){await frame();const n=performance.now();if(!paused&&visible)ms+=n-last;last=n;typed.textContent=text.slice(0,Math.ceil(ms/26))}};
+const show=()=>{const t=cut.currentTime;fill.style.width=t/4.2*100+'%';tc.textContent='0:'+Math.floor(START+t)};
+const seek=t=>new Promise(r=>{if(Math.abs(cut.currentTime-t)<.02)return r();cut.addEventListener('seeked',r,{once:true});cut.currentTime=t});
+const playTo=async t=>{while(cut.currentTime<t){if(paused||!visible)cut.pause();else if(cut.paused)await cut.play().catch(()=>{paused=true;label()});show();await frame()}cut.pause();await seek(t);show()};
+const label=()=>btn.textContent=paused?'Play':'Pause';
+async function run(){
+  if(cut.readyState<2){cut.preload='auto';cut.load();await new Promise(r=>cut.addEventListener('loadeddata',r,{once:true}))}
+  demo.classList.add('live');
+  for(;;){
+    items.forEach(l=>l.classList.remove('on'));typed.textContent='';await seek(0);show();
+    for(let i=0;i<items.length;i++){
+      const text=items[i].querySelector('span').lastChild.textContent;
+      state.textContent='Finding the frame';await playTo(STOPS[i]);
+      state.textContent='Approved by the director';await wait(350);
+      await type(text);
+      state.textContent='Checking timecode and text';await wait(600);state.textContent='Posted';await wait(400);
+      items[i].classList.add('on');typed.textContent='';await wait(700);
+    }
+    await wait(3200);
+  }
+}
+const start=()=>{if(!started){started=true;run()}};
+btn.onclick=()=>{paused=!paused;label();start()};label();
+new IntersectionObserver(e=>{visible=e[0].isIntersecting;if(visible&&!paused)start()},{threshold:.25}).observe(demo);
+</script>
+</body></html>
