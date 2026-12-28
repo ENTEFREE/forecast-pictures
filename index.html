@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@ForecastPics">
 <link rel="preload" href="schibsted-400.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="style.css?v=20261227">
+<link rel="stylesheet" href="style.css?v=20261227b">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -86,6 +86,26 @@
 <section id="work" class="dark"><div class="wrap">
 <div class="two"><h2>What you can hire us to make</h2>
 <div class="prose"><p>Vertical series, films and commercials, in live action and with AI. We come from sets, where you can move the camera a few inches to find the door over an actor’s shoulder. We want that same control over a generated shot.</p><p>So we are building a 3D stage that runs in a browser. We place the characters, set the camera, and hand those frames to the video model as references. It is a working prototype on open-source software. With the right permissions, we’d like to open that same set to viewers when the film ends.</p></div></div>
+<aside id="speechcut" class="two" aria-labelledby="speechcut-title">
+<div>
+<h3 id="speechcut-title"><svg width="22" height="32" viewBox="0 0 22 32" aria-hidden="true"><path d="M2 11v10M8 5v22M14 2v28M20 8v16"/></svg>SpeechCut</h3>
+<p>Free, open-source editing skill for Codex and Claude Code</p>
+</div>
+<div class="tool-copy">
+<p>Give SpeechCut a folder of Mandarin talking-head clips. It edits them into one vertical video with Chinese and English captions and a cover.</p>
+<div class="tool-links">
+<a href="https://github.com/ENTEFREE/SpeechCut" target="_blank" rel="noopener noreferrer" aria-label="Get SpeechCut on GitHub (opens in a new tab)">Get it on GitHub<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a>
+<a id="watch-speechcut" href="speechcut-demo.mp4" aria-label="Watch the SpeechCut demo, 24 seconds"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5 14 8 3 14.5Z"/></svg>Watch demo <span>0:24</span></a>
+</div>
+</div>
+</aside>
+<dialog id="speechcut-viewer" aria-labelledby="demo-title">
+<form method="dialog"><h4 id="demo-title">SpeechCut demo</h4><button type="submit" autofocus>Close <span aria-hidden="true">×</span></button></form>
+<video controls playsinline preload="none" width="1920" height="1080" aria-label="SpeechCut removes a false start from a Mandarin recording, keeps a breath and exports a captioned vertical video.">
+<track kind="captions" label="English" srclang="en" src="speechcut-en.vtt">
+<track kind="captions" label="中文" srclang="zh-Hans" src="speechcut-zh.vtt">
+</video>
+</dialog>
 </div></section>
 
 <section id="founder"><div class="wrap">
@@ -100,11 +120,31 @@
 </main>
 <footer class="dark"><div class="wrap">
 <div class="studio"><span>© 2026 Forecast Pictures LLC</span><span>Jersey City, New Jersey</span></div>
-<nav class="social" aria-label="Forecast Pictures social profiles">
+<nav class="social" aria-label="Forecast Pictures links">
+<a href="#speechcut">SpeechCut</a>
 <a href="https://x.com/ForecastPics" target="_blank" rel="noopener noreferrer" aria-label="X @ForecastPics (opens in a new tab)">X @ForecastPics<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a>
 <a href="https://www.linkedin.com/company/forecast-pictures-ai/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn, Forecast Pictures (opens in a new tab)">LinkedIn<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a>
 </nav>
 </div></footer>
+<script>
+const viewer=document.querySelector('#speechcut-viewer'),watch=document.querySelector('#watch-speechcut'),preview=viewer.querySelector('video');
+if(typeof viewer.showModal==='function'){
+  watch.setAttribute('aria-haspopup','dialog');
+  watch.addEventListener('click',event=>{
+    if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+    event.preventDefault();
+    viewer.showModal();
+    preview.src=watch.href;
+    preview.play().catch(()=>{});
+  });
+  viewer.addEventListener('click',event=>{if(event.target===viewer)viewer.close()});
+  viewer.addEventListener('close',()=>{
+    preview.pause();
+    preview.removeAttribute('src');
+    preview.load();
+  });
+}
+</script>
 <script>
 const $=s=>document.querySelector(s),demo=$('#demo'),cut=$('#cut'),items=[...document.querySelectorAll('.posted li')],
 typed=$('#typed'),tc=$('#tc'),state=$('#state'),fill=$('.bar i'),btn=$('.play');
